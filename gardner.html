@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<style>
+	} @font-face {
+        font-family: Georgia;
+        src: url("../Georgia.ttf");
+	} main p {
+        font: 15pt/1.4em Georgia, serif;
+        width: 51ch;
+        margin: 24px auto;
+		} h1 {
+        font: 60pt/1.4em 'Dancing Script';
+        text-align: center;
+        margin-top: 64px;
+        text-shadow: 2px 3px 6px lightgreen;
+	} #bg {
+        width: 600px;
+        height: 324px;
+        margin: 0 auto;
+        background: url("garden.JPG");
+        overflow: hidden;
+    } #gardner {
+        width: 211px;
+        height: 200px;
+        z-index: 2;
+        position: relative;
+        top: 70px;
+        left: 10px;
+        animation-name: letsgo;
+        animation-duration: 11s;
+        animation-fill-mode: forwards;
+        animation-play-state: paused;
+    } button {
+        width: 50px;
+        height: 50px;
+        background: gold;
+        border-radius: 50%;
+        top: 10px;
+        position: relative;
+        left: 10px;
+        display: block;
+        cursor: pointer;
+    } @keyframes letsgo {
+        0% {left: 10px;}
+        100% {left: 120vw;}
+    }
+</style>
+</head>
+
+<body>
+	<h1>Gardening</h1>
+    <div id="bg">
+        <button onClick="document.getElementById('gardner').style.animationPlayState='running';">Go!</button>
+        <img id="gardner" src="gardener.PNG" />
+    </div>
+    <main>
+        <p>Gardening offers a wide range of benefits for both physical and mental well-being. It provides an excellent form of low-impact exercise, improving strength, flexibility, and cardiovascular health. Spending time outdoors in nature reduces stress, anxiety, and depression, while nurturing plants fosters mindfulness and patience.</p>
+        <p>Gardening also promotes sustainability by encouraging the growth of fresh, organic produce and supporting local ecosystems through pollinator-friendly plants. Beyond health and environmental advantages, it enhances the beauty of homes and communities, creating a sense of accomplishment and connection to nature.</p>
+        <p>Top Benefits of Gardening:
+Improves physical fitness and mobility
+Reduces stress and boosts mental health
+Provides access to fresh, healthy produce
+Supports biodiversity and sustainability
+Encourages mindfulness and relaxation
+Beautifies living spaces
+Strengthens community connections through shared gardens.</p>
+        </main>
+    
+</body>
+</html>
